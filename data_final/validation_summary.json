@@ -1,0 +1,22 @@
+{
+  "sampled_days": 276,
+  "planned_archives": 1104,
+  "retrieved_archives": 1051,
+  "failed_archives": 53,
+  "initial_retrieved_archives": 995,
+  "substituted_slots": 56,
+  "complete_days": 243,
+  "days_with_no_archives": 0,
+  "raw_records": 1529675,
+  "eligible_url_days": 1524931,
+  "core_url_days": 1011,
+  "core_distinct_urls": 1011,
+  "digital_context_core_url_days": 695,
+  "additional_only_url_days": 82,
+  "unique_all_candidates": 1093,
+  "core_source_domains": 686,
+  "checks_passed": 13,
+  "failed_archive_reasons": {
+    "HTTP 404: Not Found": 53
+  }
+}

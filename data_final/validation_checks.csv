@@ -1,0 +1,14 @@
+check,status,detail
+Predefined sampling frame,PASS,4 slots per day; 92 days per year
+Availability fallback scope,PASS,same date and six-hour block; originally retrieved slots not changed
+Archive metadata completeness,PASS,1051 retrieved archives
+Raw row reconciliation,PASS,raw = excluded categories + eligible before deduplication
+Eligible URL-day reconciliation,PASS,first title-bearing non-translated web record per URL-day retained
+Daily totals match manifest,PASS,one-to-many batch mapping
+Daily and source-day aggregation reconciled,PASS,349072 source-day rows
+Article matching criteria,PASS,1093 matched URL-day records
+Candidate deduplication,PASS,1093 URL-day candidates; 1093 distinct URLs
+First occurrence distinct URL file,PASS,unique file corresponds to candidate URL set
+Candidate daily counts,PASS,collected candidates equal manifest counts
+Digital-context flags,PASS,flag = headline digital term OR specified GKG media/cyber theme
+Valid candidate scope,PASS,title-bearing web records; translated GKG ID marker excluded

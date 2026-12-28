@@ -1,0 +1,4 @@
+year,days_processed,complete_days,days_any_batch,batches_planned,batches_retrieved,raw_records,eligible_unique_url_days,core_url_days,core_unique_urls,core_digital_url_days,additional_url_days,core_per_10000
+2019,92,92,92,368,368,650774,647745,294,294,187,43,4.538823
+2020,92,60,92,368,318,486120,485071,424,424,296,19,8.740988
+2022,92,91,92,368,365,392781,392115,293,293,212,20,7.472298

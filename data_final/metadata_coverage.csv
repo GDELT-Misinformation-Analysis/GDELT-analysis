@@ -1,0 +1,16 @@
+year,field,core_url_days,available,missing,available_percent
+2019,tone,294,294,0,100.0
+2019,countries_mentioned,294,258,36,87.76
+2019,locations,294,258,36,87.76
+2019,themes,294,280,14,95.24
+2019,organisations,294,260,34,88.44
+2020,tone,424,424,0,100.0
+2020,countries_mentioned,424,330,94,77.83
+2020,locations,424,330,94,77.83
+2020,themes,424,412,12,97.17
+2020,organisations,424,388,36,91.51
+2022,tone,293,293,0,100.0
+2022,countries_mentioned,293,226,67,77.13
+2022,locations,293,226,67,77.13
+2022,themes,293,288,5,98.29
+2022,organisations,293,252,41,86.01

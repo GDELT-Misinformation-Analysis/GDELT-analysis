@@ -1,0 +1,70 @@
+dataset,field,definition,unit_or_format
+candidate_articles; unique_candidate_articles,day,UTC sampled archive date (not event date),YYYY-MM-DD
+candidate_articles; unique_candidate_articles,year,Selected comparison year,year
+candidate_articles; unique_candidate_articles,batch,Timestamp of selected GKG archive,YYYYMMDDHHMMSS
+candidate_articles; unique_candidate_articles,block,"Six-hour UTC block, 0=00:00, 1=06:00, 2=12:00, 3=18:00",0–3
+candidate_articles; unique_candidate_articles,gkg_record_id,GDELT unique record identifier,string
+candidate_articles; unique_candidate_articles,gkg_date,Original GKG timestamp field,YYYYMMDDHHMMSS
+candidate_articles; unique_candidate_articles,source_domain,GKG source common name or URL host fallback,string
+candidate_articles; unique_candidate_articles,article_url,Conservatively normalised HTTP(S) URL,URL
+candidate_articles; unique_candidate_articles,headline,HTML-decoded article title metadata,text
+candidate_articles; unique_candidate_articles,selection,core for core headline match; additional for secondary terms only,category
+candidate_articles; unique_candidate_articles,core_terms,Matched main headline terms,semicolon-delimited list
+candidate_articles; unique_candidate_articles,additional_terms,Matched secondary headline terms,semicolon-delimited list
+candidate_articles; unique_candidate_articles,tone,First component of GDELT document tone field; blank if unavailable,GDELT tone score
+candidate_articles; unique_candidate_articles,themes,Unique GKG theme codes present,semicolon-delimited list
+candidate_articles; unique_candidate_articles,countries_mentioned,"Country codes of locations mentioned in article, not publisher origin",semicolon-delimited GDELT country codes
+candidate_articles; unique_candidate_articles,locations,Raw enhanced place records with GKG metadata and offsets,GKG delimited field
+candidate_articles; unique_candidate_articles,organisations,GKG organisation names detected,semicolon-delimited list
+candidate_articles; unique_candidate_articles,digital_context_flag,Indicator of headline digital terms or specified GKG cyber/social-media themes; not proof of cyber activity,0/1
+candidate_articles; unique_candidate_articles,digital_context_terms,Digital-context headline matches,semicolon-delimited list
+candidate_articles; unique_candidate_articles,digital_context_themes,Matching GKG digital-context theme codes,semicolon-delimited list
+candidate_articles; unique_candidate_articles,translation_info,Original GKG translation information,GKG field
+daily_coverage,day,UTC sample date,date
+daily_coverage,year,Comparison year,year
+daily_coverage,batches_planned,Selected slots per day,count
+daily_coverage,batches_retrieved,Final selected archives retrieved and parsed,count
+daily_coverage,valid_coverage,All four effective slots retrieved,0/1
+daily_coverage,raw_records,Raw records from retrieved selected archives,count
+daily_coverage,malformed_records,Records not containing 27 tab-separated fields,count
+daily_coverage,non_web_records,Valid-format records without HTTP(S) URL,count
+daily_coverage,translated_records,Web records excluded due to GKG -T marker,count
+daily_coverage,missing_headline,Non-translated web records without title metadata,count
+daily_coverage,eligible_before_dedup,Title-bearing non-translated web records before same-day URL deduplication,count
+daily_coverage,duplicate_url_within_day,Repeated normalised URL beyond first eligible same-day observation,count
+daily_coverage,eligible_unique_urls,Distinct eligible URLs within sampled date; denominator,count
+daily_coverage,core_matches,Distinct eligible URLs with core headline terms,count
+daily_coverage,additional_matches,Distinct eligible URLs with additional terms only,count
+daily_coverage,core_digital_context,Core candidates with digital-context flag,count
+daily_coverage,core_per_10000,"Core candidates divided by distinct eligible URLs, multiplied by 10,000; blank when denominator zero","rate per 10,000 URL-days"
+source_day_coverage,day,UTC sampled date,date
+source_day_coverage,year,Comparison year,year
+source_day_coverage,source_domain,Source associated with first eligible URL on this date,string
+source_day_coverage,eligible,Eligible unique URL-day denominator for source,count
+source_day_coverage,core,Core headline matches,count
+source_day_coverage,secondary_only,Additional-only headline matches,count
+source_day_coverage,core_digital,Core matches with digital indicator,count
+archive_manifest; initial_archive_manifest,day,UTC date of archive,date
+archive_manifest; initial_archive_manifest,year,Comparison year,year
+archive_manifest; initial_archive_manifest,block,Six-hour block,0–3
+archive_manifest; initial_archive_manifest,batch,Archive timestamp,YYYYMMDDHHMMSS
+archive_manifest; initial_archive_manifest,url,Original archive download URL,URL
+archive_manifest; initial_archive_manifest,status,Retrieved or exact download/parse failure,text
+archive_manifest; initial_archive_manifest,http_code,Download response status when available,HTTP status
+archive_manifest; initial_archive_manifest,attempts,Attempts for this archive,count
+archive_manifest; initial_archive_manifest,retrieved_utc,Timestamp of successful archive download,ISO 8601 UTC
+archive_manifest; initial_archive_manifest,bytes,Compressed downloaded archive size,bytes
+archive_manifest; initial_archive_manifest,sha256,SHA-256 hash of compressed source archive,64-character hexadecimal
+fallback_mapping,initial_batch,Initially seeded slot,timestamp
+fallback_mapping,initial_status,Initial retrieval outcome,text
+fallback_mapping,effective_batch,Slot used after availability-only fallback,timestamp
+fallback_mapping,effective_status,Effective retrieval outcome,text
+fallback_mapping,substituted,Effective slot differs from initial slot,0/1
+fallback_mapping,effective_url,Final source archive URL,URL
+fallback_mapping,initial_sha256,Digest of initial source archive if retrieved,hash
+fallback_mapping,effective_sha256,Digest of effective archive if retrieved,hash
+fallback_attempts,alternative_order,Order tested in pre-specified shuffled backup list,integer
+fallback_attempts,alternative_batch,Tested alternative timestamp in same date/block,timestamp
+fallback_attempts,head_status,Availability HEAD outcome,HTTP status/text
+fallback_attempts,content_length,Content length reported by HEAD if present,bytes
+fallback_attempts,selected,First HTTP 200 alternative selected,0/1

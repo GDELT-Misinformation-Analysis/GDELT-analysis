@@ -1,0 +1,73 @@
+topic,label,rank,term,weight
+1,media / social / social media,1,media,0.9053041896004987
+1,media / social / social media,2,social,0.6313901342193338
+1,media / social / social media,3,social media,0.6303393950187882
+1,media / social / social media,4,study,0.06084218342942714
+1,media / social / social media,5,concludes,0.060736360076479416
+1,media / social / social media,6,stem,0.05072479649068388
+1,media / social / social media,7,dr,0.045478275407872734
+1,media / social / social media,8,stop,0.04425935819216081
+1,media / social / social media,9,nigeria,0.043300831134428036
+1,media / social / social media,10,files,0.04018395357359894
+1,media / social / social media,11,eu,0.03940526231301216
+1,media / social / social media,12,check,0.038819321559839325
+2,election / day / election day,1,election,1.3090088528693649
+2,election / day / election day,2,day,0.16418331496418673
+2,election / day / election day,3,election day,0.16418331496418673
+2,election / day / election day,4,officials,0.1361648561426608
+2,election / day / election day,5,ahead,0.1316056857031208
+2,election / day / election day,6,facebook,0.12823379247668343
+2,election / day / election day,7,ahead election,0.11850074584094751
+2,election / day / election day,8,official,0.09342487152983724
+2,election / day / election day,9,security,0.0931695901338437
+2,election / day / election day,10,pennsylvania,0.08749160954339845
+2,election / day / election day,11,russia,0.08028446560902178
+2,election / day / election day,12,voters,0.07627456019359954
+3,covid / vaccine / covid vaccine,1,covid,1.2159722732457119
+3,covid / vaccine / covid vaccine,2,vaccine,0.625215859271898
+3,covid / vaccine / covid vaccine,3,covid vaccine,0.45340338684782383
+3,covid / vaccine / covid vaccine,4,facebook,0.2564365620993724
+3,covid / vaccine / covid vaccine,5,remove,0.19859931399602077
+3,covid / vaccine / covid vaccine,6,fight,0.1676002199602181
+3,covid / vaccine / covid vaccine,7,remove covid,0.1619474358793064
+3,covid / vaccine / covid vaccine,8,coronavirus,0.1484260172101679
+3,covid / vaccine / covid vaccine,9,pandemic,0.1469860395543842
+3,covid / vaccine / covid vaccine,10,health,0.1245406842368182
+3,covid / vaccine / covid vaccine,11,covid vaccines,0.11391388410714971
+3,covid / vaccine / covid vaccine,12,vaccines,0.11357990419382019
+4,law / singapore / facebook,1,law,1.134288589179031
+4,law / singapore / facebook,2,singapore,0.6429091668832204
+4,law / singapore / facebook,3,facebook,0.6121702924610243
+4,law / singapore / facebook,4,singapore law,0.4022241097469286
+4,law / singapore / facebook,5,post,0.3598647898317412
+4,law / singapore / facebook,6,time,0.18301186486383664
+4,law / singapore / facebook,7,correction,0.16343968770750383
+4,law / singapore / facebook,8,issues,0.16087083605713734
+4,law / singapore / facebook,9,user,0.1516743166685684
+4,law / singapore / facebook,10,user post,0.13509142795456142
+4,law / singapore / facebook,11,spread,0.12373629327480834
+4,law / singapore / facebook,12,anti,0.11545430066179749
+5,twitter / policy / covid policy,1,twitter,1.167600376942145
+5,twitter / policy / covid policy,2,policy,0.7170473435383855
+5,twitter / policy / covid policy,3,covid policy,0.4200577051048982
+5,twitter / policy / covid policy,4,paypal,0.29040552800242686
+5,twitter / policy / covid policy,5,john,0.28648742841300673
+5,twitter / policy / covid policy,6,musk,0.25982891972553446
+5,twitter / policy / covid policy,7,elton,0.25893611865174654
+5,twitter / policy / covid policy,8,elton john,0.25893611865174654
+5,twitter / policy / covid policy,9,spreading,0.25587361976313694
+5,twitter / policy / covid policy,10,fine,0.19614750529987574
+5,twitter / policy / covid policy,11,unchecked,0.17707963231707555
+5,twitter / policy / covid policy,12,accounts,0.15225269092024765
+6,trump / campaign / calls,1,trump,1.4960884593364194
+6,trump / campaign / calls,2,campaign,0.3150866319078526
+6,trump / campaign / calls,3,calls,0.22741743538941261
+6,trump / campaign / calls,4,trump campaign,0.1756945414679582
+6,trump / campaign / calls,5,story,0.14520269124650576
+6,trump / campaign / calls,6,donald,0.13465293935545045
+6,trump / campaign / calls,7,donald trump,0.13465293935545045
+6,trump / campaign / calls,8,russian,0.12993083176782577
+6,trump / campaign / calls,9,lies,0.10366890815449796
+6,trump / campaign / calls,10,covid,0.10045532220211373
+6,trump / campaign / calls,11,spreads,0.09980441387532053
+6,trump / campaign / calls,12,president,0.09932352300531226

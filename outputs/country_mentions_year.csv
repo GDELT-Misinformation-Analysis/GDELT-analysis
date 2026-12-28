@@ -1,0 +1,259 @@
+year,country,code,article_mentions
+2019,Afghanistan,AF,4
+2019,Argentina,AR,1
+2019,Australia,AS,21
+2019,Austria,AU,1
+2019,Bangladesh,BG,8
+2019,Belgium,BE,1
+2019,Brazil,BR,5
+2019,Cambodia,CB,2
+2019,Cameroon,CM,2
+2019,Canada,CA,14
+2019,Central African Republic,CT,1
+2019,China,CH,54
+2019,Congo,CF,1
+2019,Cote dIvoire,IV,1
+2019,Cuba,CU,1
+2019,Czechoslovakia,LO,1
+2019,Egypt,EG,3
+2019,Estonia,EN,2
+2019,Ethiopia,ET,5
+2019,Fiji,FJ,1
+2019,Finland,FI,3
+2019,France,FR,9
+2019,Gabon,GB,1
+2019,Germany,GM,11
+2019,Ghana,GH,2
+2019,Greece,GR,1
+2019,Guam,GQ,1
+2019,Guyana,GY,1
+2019,Hong Kong,HK,19
+2019,India,IN,23
+2019,Indonesia,ID,9
+2019,Iran,IR,10
+2019,Iraq,IZ,2
+2019,Ireland,EI,2
+2019,Israel,IS,3
+2019,Italy,IT,2
+2019,Japan,JA,8
+2019,Jersey,JE,3
+2019,Kazakhstan,KZ,4
+2019,Latvia,LG,1
+2019,Lebanon,LE,4
+2019,Libya,LY,4
+2019,Lithuania,LH,1
+2019,Macau,MC,1
+2019,Macedonia,MK,1
+2019,Madagascar,MA,2
+2019,Malaysia,MY,17
+2019,Mexico,MX,2
+2019,Moldova,MD,1
+2019,Montenegro,MJ,1
+2019,Morocco,MO,1
+2019,Mozambique,MZ,2
+2019,Netherlands,NL,2
+2019,New Zealand,NZ,3
+2019,Nigeria,NI,8
+2019,North Korea,KN,1
+2019,Pakistan,PK,8
+2019,Philippines,RP,6
+2019,Puerto Rico,RQ,1
+2019,Qatar,QA,1
+2019,Russia,RS,61
+2019,Saudi Arabia,SA,1
+2019,Serbia,RI,1
+2019,Singapore,SN,34
+2019,Solomon Islands,BP,1
+2019,South Africa,SF,6
+2019,South Korea,KS,7
+2019,Spain,SP,3
+2019,Sri Lanka,CE,2
+2019,Sudan,SU,6
+2019,Sweden,SW,2
+2019,Syria,SY,2
+2019,Taiwan,TW,6
+2019,Thailand,TH,11
+2019,Turkey,TU,8
+2019,Ukraine,UP,30
+2019,United Arab Emirates,AE,1
+2019,United Kingdom,UK,28
+2019,United States,US,128
+2019,Venezuela,VE,1
+2019,"Vietnam, Democratic Republic of",VM,11
+2019,West Bank,WE,1
+2019,Zimbabwe,ZI,5
+2020,Afghanistan,AF,2
+2020,Albania,AL,1
+2020,Algeria,AG,1
+2020,Argentina,AR,2
+2020,Armenia,AM,1
+2020,Australia,AS,16
+2020,Austria,AU,3
+2020,Azerbaijan,AJ,1
+2020,Bahrain,BA,1
+2020,Belarus,BO,1
+2020,Belgium,BE,15
+2020,Brazil,BR,6
+2020,Brunei,BX,1
+2020,Bulgaria,BU,2
+2020,Cameroon,CM,1
+2020,Canada,CA,36
+2020,Central African Republic,CT,2
+2020,China,CH,51
+2020,Colombia,CO,1
+2020,Congo,CF,1
+2020,Croatia,HR,2
+2020,Cuba,CU,3
+2020,Cyprus,CY,2
+2020,Czech Republic,EZ,4
+2020,Djibouti,DJ,1
+2020,Egypt,EG,3
+2020,Estonia,EN,4
+2020,Ethiopia,ET,1
+2020,Finland,FI,2
+2020,France,FR,14
+2020,Gabon,GB,1
+2020,Georgia,GG,1
+2020,Germany,GM,10
+2020,Ghana,GH,1
+2020,Greece,GR,3
+2020,Hungary,HU,2
+2020,India,IN,42
+2020,Indonesia,ID,2
+2020,Iran,IR,28
+2020,Iraq,IZ,1
+2020,Ireland,EI,9
+2020,Israel,IS,5
+2020,Italy,IT,9
+2020,Jamaica,JM,1
+2020,Japan,JA,7
+2020,Kenya,KE,2
+2020,Kuwait,KU,2
+2020,Latvia,LG,3
+2020,Lesotho,LT,1
+2020,Libya,LY,4
+2020,Lithuania,LH,6
+2020,Luxembourg,LU,2
+2020,Madagascar,MA,1
+2020,Malawi,MI,1
+2020,Malaysia,MY,7
+2020,Mali,ML,1
+2020,Mexico,MX,4
+2020,Morocco,MO,1
+2020,Nepal,NP,1
+2020,Netherlands,NL,4
+2020,New Zealand,NZ,4
+2020,Nigeria,NI,7
+2020,North Korea,KN,4
+2020,Pakistan,PK,16
+2020,Philippines,RP,4
+2020,Poland,PL,6
+2020,Portugal,PO,4
+2020,Qatar,QA,3
+2020,Russia,RS,90
+2020,Rwanda,RW,1
+2020,Saint Lucia,ST,1
+2020,Saudi Arabia,SA,9
+2020,Serbia,RI,1
+2020,Sierra Leone,SL,1
+2020,Singapore,SN,15
+2020,Slovenia,SI,1
+2020,Somalia,SO,3
+2020,South Africa,SF,4
+2020,South Korea,KS,4
+2020,Spain,SP,10
+2020,Sri Lanka,CE,1
+2020,Sudan,SU,1
+2020,Sweden,SW,5
+2020,Switzerland,SZ,1
+2020,Syria,SY,2
+2020,Taiwan,TW,2
+2020,Thailand,TH,2
+2020,Tunisia,TS,1
+2020,Turkey,TU,7
+2020,Ukraine,UP,16
+2020,United Arab Emirates,AE,2
+2020,United Kingdom,UK,84
+2020,United States,US,209
+2020,Venezuela,VE,4
+2020,"Vietnam, Democratic Republic of",VM,2
+2020,Zimbabwe,ZI,4
+2022,Afghanistan,AF,1
+2022,Albania,AL,1
+2022,Argentina,AR,1
+2022,Armenia,AM,2
+2022,Australia,AS,2
+2022,Azerbaijan,AJ,1
+2022,"Bahamas, The",BF,1
+2022,Belarus,BO,1
+2022,Brazil,BR,8
+2022,Cameroon,CM,1
+2022,Canada,CA,14
+2022,Chile,CI,2
+2022,China,CH,29
+2022,Colombia,CO,1
+2022,Costa Rica,CS,1
+2022,Czech Republic,EZ,1
+2022,Czechoslovakia,LO,1
+2022,Ecuador,EC,1
+2022,Egypt,EG,2
+2022,Estonia,EN,1
+2022,Ethiopia,ET,1
+2022,Finland,FI,3
+2022,France,FR,7
+2022,Germany,GM,7
+2022,Ghana,GH,2
+2022,Greece,GR,3
+2022,Haiti,HA,1
+2022,Hungary,HU,1
+2022,India,IN,11
+2022,Iran,IR,13
+2022,Iraq,IZ,6
+2022,Ireland,EI,2
+2022,Israel,IS,8
+2022,Italy,IT,1
+2022,Jamaica,JM,1
+2022,Japan,JA,2
+2022,Jersey,JE,1
+2022,Kenya,KE,1
+2022,Latvia,LG,3
+2022,Lithuania,LH,1
+2022,Malaysia,MY,2
+2022,Mauritius,MP,1
+2022,Mexico,MX,1
+2022,Micronesia,FM,1
+2022,Moldova,MD,4
+2022,Montenegro,MJ,1
+2022,Nepal,NP,2
+2022,New Zealand,NZ,3
+2022,Nigeria,NI,5
+2022,Pakistan,PK,7
+2022,Philippines,RP,6
+2022,Poland,PL,5
+2022,Portugal,PO,3
+2022,Qatar,QA,1
+2022,Romania,RO,3
+2022,Russia,RS,42
+2022,Rwanda,RW,2
+2022,Saudi Arabia,SA,2
+2022,Sierra Leone,SL,1
+2022,Singapore,SN,2
+2022,South Africa,SF,1
+2022,South Korea,KS,1
+2022,Spain,SP,15
+2022,Sri Lanka,CE,1
+2022,Sweden,SW,1
+2022,Switzerland,SZ,1
+2022,Syria,SY,1
+2022,Taiwan,TW,2
+2022,Thailand,TH,1
+2022,Tunisia,TS,1
+2022,Turkey,TU,16
+2022,Turkmenistan,TX,1
+2022,Ukraine,UP,21
+2022,United Kingdom,UK,24
+2022,United States,US,136
+2022,Uruguay,UY,1
+2022,"Vietnam, Democratic Republic of",VM,2
+2022,West Bank,WE,2
+2022,Zimbabwe,ZI,1

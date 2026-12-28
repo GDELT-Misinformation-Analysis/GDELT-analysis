@@ -1,0 +1,16 @@
+check,status,detail
+Scope totals,PASS,"276 days; 1,011 core articles; 695 digital indicator; 1,524,931 eligible URL-days"
+Independent URL deduplication,PASS,all main URLs distinct
+Fixed matched-day sensitivity,PASS,60 calendar dates x 3 years
+Independent coefficient fit: H1_coverage_primary,PASS,max absolute difference 1.77e-12
+Independent coefficient fit: H2_tone_primary,PASS,max absolute difference 1.12e-14
+Independent coefficient fit: H3_digital_primary,PASS,max absolute difference 1.21e-13
+Model score convergence,PASS,15 model specifications
+Contrast confidence interval order,PASS,all contrasts included
+Holm omnibus reproducible,PASS,3 primary omnibus tests
+Holm pairwise reproducible,PASS,all model contrasts
+Coverage rates independent calculation,PASS,year numerator/denominator match
+NMF assignments reconcile,PASS,"745 modelled unique headline-year texts, 6 exploratory topics"
+themes co-mentions,PASS,66 edge counts independently checked
+organisations co-mentions,PASS,37 edge counts independently checked
+Figure integrity,PASS,11 PNG figures decode; visually inspected separately

@@ -1,0 +1,20 @@
+{
+  "core_articles": 1011,
+  "digital_context": 695,
+  "eligible_url_days": 1524931,
+  "sampled_days": 276,
+  "matched_dates_per_year": 60,
+  "matched_daily_observations": 180,
+  "matched_article_observations": 651,
+  "core_distinct_headlines_within_year": 780,
+  "core_country_metadata": 814,
+  "core_org_metadata": 900,
+  "software": {
+    "python": "3.12.16",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "scikit_learn": "1.8.0",
+    "matplotlib": "3.10.8"
+  }
+}

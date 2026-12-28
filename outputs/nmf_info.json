@@ -1,0 +1,17 @@
+{
+  "input_core_articles": 1011,
+  "unique_normalised_headlines_within_year": 780,
+  "zero_vector_exclusions": 35,
+  "modelled_headlines": 745,
+  "vocabulary_size": 485,
+  "k_selected": 6,
+  "selection_rule": "support >= 5%, stability >= 0.60, all converged; highest NPMI",
+  "labels": {
+    "1": "media / social / social media",
+    "2": "election / day / election day",
+    "3": "covid / vaccine / covid vaccine",
+    "4": "law / singapore / facebook",
+    "5": "twitter / policy / covid policy",
+    "6": "trump / campaign / calls"
+  }
+}

@@ -1,0 +1,13 @@
+node,article_mentions,degree,weighted_strength
+facebook,354,9,556
+twitter,346,9,541
+google,93,7,231
+instagram,98,7,223
+youtube,78,7,193
+white house,66,9,140
+reuters,67,6,111
+associated press,56,5,105
+new york times,50,5,90
+cnn,58,4,71
+european union,44,3,36
+washington post,29,3,27

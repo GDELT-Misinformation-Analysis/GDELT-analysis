@@ -1,0 +1,38 @@
+node_a,node_b,co_mentions,jaccard
+facebook,twitter,206,0.41700404858299595
+facebook,instagram,85,0.23160762942779292
+google,twitter,71,0.19293478260869565
+facebook,google,71,0.18882978723404256
+instagram,twitter,61,0.15926892950391644
+twitter,youtube,54,0.14594594594594595
+facebook,youtube,54,0.14285714285714285
+associated press,facebook,39,0.10512129380053908
+reuters,twitter,38,0.10133333333333333
+twitter,white house,34,0.08994708994708994
+associated press,twitter,33,0.08943089430894309
+google,youtube,31,0.22142857142857142
+facebook,reuters,30,0.07672634271099744
+facebook,white house,29,0.0741687979539642
+instagram,youtube,26,0.17333333333333334
+new york times,twitter,24,0.06451612903225806
+cnn,white house,23,0.22772277227722773
+google,instagram,23,0.13690476190476192
+european union,facebook,21,0.05570291777188329
+facebook,new york times,21,0.05483028720626632
+cnn,new york times,20,0.22727272727272727
+cnn,twitter,20,0.052083333333333336
+associated press,google,17,0.12878787878787878
+reuters,youtube,14,0.10687022900763359
+new york times,white house,13,0.1262135922330097
+new york times,washington post,12,0.1791044776119403
+google,reuters,10,0.06666666666666667
+instagram,white house,10,0.06493506493506493
+instagram,reuters,10,0.06451612903225806
+european union,reuters,9,0.08823529411764706
+cnn,washington post,8,0.10126582278481013
+associated press,white house,8,0.07017543859649122
+white house,youtube,8,0.058823529411764705
+associated press,instagram,8,0.0547945205479452
+google,white house,8,0.052980132450331126
+washington post,white house,7,0.07954545454545454
+european union,youtube,6,0.05172413793103448
